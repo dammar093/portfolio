@@ -191,11 +191,7 @@ export async function PATCH(
               seo_type: SeoType.PROJECT,
             },
             update: {
-              og_ttile: updatedTitle,
               slug: updatedSlug,
-              og_description: updatedDescription.slice(0, 160),
-              og_image: imagePath,
-              seo_type: SeoType.PROJECT,
             },
           },
         },
