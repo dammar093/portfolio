@@ -9,9 +9,9 @@ export const pages = [
 ] as const;
 
 export const pageOptions = [
-  { title: "Our Projects", slug: "projects" },
+  { title: "Projects", slug: "projects" },
   { title: "Blogs", slug: "blogs" },
-  { title: "Our Services", slug: "services" },
+  { title: "Services", slug: "services" },
   { title: "About Us", slug: "about" },
   { title: "Contact Us", slug: "contact" },
 ] as const;
