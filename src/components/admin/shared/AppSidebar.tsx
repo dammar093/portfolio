@@ -50,7 +50,9 @@ return (
     </SidebarHeader>
 
     {/* Scrollable Content */}
-    <SidebarContent className="flex-1 overflow-y-auto px-2">
+    {/* data-lenis-prevent: stops the root Lenis instance from scrolling the page instead */}
+    <SidebarContent data-lenis-prevent
+        className="flex-1 overflow-y-auto overscroll-contain px-2 [scrollbar-width:thin] [scrollbar-color:var(--primary)_transparent]">
         <SidebarGroup>
             <SidebarMenu className="flex flex-col gap-5">
                 {adminRoutes.map((route) => {
