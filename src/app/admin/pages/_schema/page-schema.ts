@@ -12,8 +12,8 @@ export const pageOptions = [
   { title: "Projects", slug: "projects" },
   { title: "Blogs", slug: "blogs" },
   { title: "Services", slug: "services" },
-  { title: "About Us", slug: "about" },
-  { title: "Contact Us", slug: "contact" },
+  { title: "About", slug: "about" },
+  { title: "Contact", slug: "contact" },
 ] as const;
 
 const pageFieldsSchema = z.object({
