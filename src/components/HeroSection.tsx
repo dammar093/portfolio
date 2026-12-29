@@ -35,7 +35,7 @@ const HeroSection = async () => {
           href={`/contact`}
           className="flex w-fit items-center justify-center gap-2 rounded-lg bg-teal-500 px-3 py-2.5 text-sm font-semibold text-white"
         >
-          Contact Us
+          Contact Me
           <ArrowUpRight size={16} />
         </Link>
       </div>
